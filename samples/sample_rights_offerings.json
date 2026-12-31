@@ -1,0 +1,163 @@
+[
+  {
+    "recordType": "rights_offering",
+    "offeringType": "일반공모",
+    "companyName": "디티앤씨알오",
+    "listingDate": "2026-12-24",
+    "firstIssuePriceKrw": 1427,
+    "finalIssuePriceKrw": 1242,
+    "referencePriceKrw": 1414,
+    "priceVsIssuePct": 113.85,
+    "subscriptionCompetitionRatio": 0.96,
+    "subscriptionCompetitionRaw": "0.96:1",
+    "underwriters": [
+      "SK증권"
+    ],
+    "ipoId": "1846",
+    "detailUrl": "https://www.38.co.kr/html/fund2/index.htm?o=v&no=1846&l=&page=&month=12&year=2026",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/listed_plan.php",
+    "scrapedAt": "2026-12-31T02:18:27Z"
+  },
+  {
+    "recordType": "rights_offering",
+    "offeringType": "일반공모",
+    "companyName": "에이프로젠바이오로직",
+    "listingDate": "2026-12-24",
+    "firstIssuePriceKrw": 1000,
+    "finalIssuePriceKrw": null,
+    "referencePriceKrw": 1115,
+    "priceVsIssuePct": 111.5,
+    "subscriptionCompetitionRatio": 1.81,
+    "subscriptionCompetitionRaw": "1.81:1",
+    "underwriters": [
+      "LS증권"
+    ],
+    "ipoId": "1847",
+    "detailUrl": "https://www.38.co.kr/html/fund2/index.htm?o=v&no=1847&l=&page=&month=12&year=2026",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/listed_plan.php",
+    "scrapedAt": "2026-12-31T02:18:27Z"
+  },
+  {
+    "recordType": "rights_offering",
+    "offeringType": "일반공모",
+    "companyName": "에이프로젠",
+    "listingDate": "2026-12-18",
+    "firstIssuePriceKrw": 1400,
+    "finalIssuePriceKrw": null,
+    "referencePriceKrw": 1393,
+    "priceVsIssuePct": 99.5,
+    "subscriptionCompetitionRatio": 1.0,
+    "subscriptionCompetitionRaw": "1:1",
+    "underwriters": [
+      "LS증권"
+    ],
+    "ipoId": "1842",
+    "detailUrl": "https://www.38.co.kr/html/fund2/index.htm?o=v&no=1842&l=&page=&month=12&year=2026",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/listed_plan.php",
+    "scrapedAt": "2026-12-31T02:18:27Z"
+  },
+  {
+    "recordType": "rights_offering",
+    "offeringType": "실권주",
+    "companyName": "큐리언트",
+    "listingDate": "2026-12-17",
+    "firstIssuePriceKrw": null,
+    "finalIssuePriceKrw": 9940,
+    "referencePriceKrw": 18400,
+    "priceVsIssuePct": 185.11,
+    "subscriptionCompetitionRatio": null,
+    "subscriptionCompetitionRaw": "실권없음",
+    "underwriters": [
+      "유안타증권",
+      "한국투자증권"
+    ],
+    "ipoId": "1822",
+    "detailUrl": "https://www.38.co.kr/html/fund2/index.htm?o=v&no=1822&l=&page=&month=12&year=2026",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/listed_plan.php",
+    "scrapedAt": "2026-12-31T02:18:27Z"
+  },
+  {
+    "recordType": "rights_offering",
+    "offeringType": "일반공모",
+    "companyName": "라메디텍",
+    "listingDate": "2026-12-17",
+    "firstIssuePriceKrw": 1497,
+    "finalIssuePriceKrw": 1526,
+    "referencePriceKrw": 1360,
+    "priceVsIssuePct": 89.12,
+    "subscriptionCompetitionRatio": 0.87,
+    "subscriptionCompetitionRaw": "0.87:1",
+    "underwriters": [
+      "SK증권"
+    ],
+    "ipoId": "1844",
+    "detailUrl": "https://www.38.co.kr/html/fund2/index.htm?o=v&no=1844&l=&page=&month=12&year=2026",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/listed_plan.php",
+    "scrapedAt": "2026-12-31T02:18:27Z"
+  },
+  {
+    "recordType": "rights_offering",
+    "offeringType": "일반공모",
+    "companyName": "캐스텍코리아",
+    "listingDate": "2026-12-16",
+    "firstIssuePriceKrw": 1192,
+    "finalIssuePriceKrw": null,
+    "referencePriceKrw": 1209,
+    "priceVsIssuePct": 101.43,
+    "subscriptionCompetitionRatio": 1.03,
+    "subscriptionCompetitionRaw": "1.03:1",
+    "underwriters": [
+      "BNK투자증권"
+    ],
+    "ipoId": "1843",
+    "detailUrl": "https://www.38.co.kr/html/fund2/index.htm?o=v&no=1843&l=&page=&month=12&year=2026",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/listed_plan.php",
+    "scrapedAt": "2026-12-31T02:18:27Z"
+  },
+  {
+    "recordType": "rights_offering",
+    "offeringType": "일반공모",
+    "companyName": "서남",
+    "listingDate": "2026-12-14",
+    "firstIssuePriceKrw": 1615,
+    "finalIssuePriceKrw": null,
+    "referencePriceKrw": 2045,
+    "priceVsIssuePct": 126.63,
+    "subscriptionCompetitionRatio": 0.03,
+    "subscriptionCompetitionRaw": "0.03:1",
+    "underwriters": [
+      "SK증권"
+    ],
+    "ipoId": "1841",
+    "detailUrl": "https://www.38.co.kr/html/fund2/index.htm?o=v&no=1841&l=&page=&month=12&year=2026",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/listed_plan.php",
+    "scrapedAt": "2026-12-31T02:18:27Z"
+  },
+  {
+    "recordType": "rights_offering",
+    "offeringType": "일반공모",
+    "companyName": "파이온엑스(구.애머릿",
+    "listingDate": "2026-12-10",
+    "firstIssuePriceKrw": 852,
+    "finalIssuePriceKrw": 1046,
+    "referencePriceKrw": 1140,
+    "priceVsIssuePct": 108.99,
+    "subscriptionCompetitionRatio": 0.059,
+    "subscriptionCompetitionRaw": "0.059:1",
+    "underwriters": [
+      "SK증권"
+    ],
+    "ipoId": "1821",
+    "detailUrl": "https://www.38.co.kr/html/fund2/index.htm?o=v&no=1821&l=&page=&month=12&year=2026",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/listed_plan.php",
+    "scrapedAt": "2026-12-31T02:18:27Z"
+  }
+]

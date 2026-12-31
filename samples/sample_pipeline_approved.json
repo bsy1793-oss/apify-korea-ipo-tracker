@@ -1,0 +1,258 @@
+[
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "소노인터내셔널",
+    "marketHint": "KOSPI",
+    "approvedDate": "2026-12-23",
+    "requestedDate": "2026-06-26",
+    "requestedDateRaw": "06/26",
+    "status": null,
+    "capitalMillionKrw": 23022,
+    "revenueMillionKrw": 2093051,
+    "netIncomeMillionKrw": -148064,
+    "underwriters": [
+      "대신증권",
+      "미래에셋증권"
+    ],
+    "sector": "휴양콘도 운영업",
+    "ipoId": "3534",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3534&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "바이다",
+    "marketHint": null,
+    "approvedDate": "2026-12-17",
+    "requestedDate": "2026-06-23",
+    "requestedDateRaw": "06/23",
+    "status": null,
+    "capitalMillionKrw": 1388,
+    "revenueMillionKrw": 14432,
+    "netIncomeMillionKrw": -3951,
+    "underwriters": [
+      "NH투자증권"
+    ],
+    "sector": "그 외 기타 전자부품 제조업",
+    "ipoId": "3532",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3532&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "비앤비코리아",
+    "marketHint": null,
+    "approvedDate": "2026-12-17",
+    "requestedDate": "2026-05-21",
+    "requestedDateRaw": "05/21",
+    "status": null,
+    "capitalMillionKrw": 2634,
+    "revenueMillionKrw": 141169,
+    "netIncomeMillionKrw": 21406,
+    "underwriters": [
+      "미래에셋증권"
+    ],
+    "sector": "화장품 제조업",
+    "ipoId": "3512",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3512&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "카카오페이스팩1호",
+    "marketHint": null,
+    "approvedDate": "2026-12-02",
+    "requestedDate": "2026-11-06",
+    "requestedDateRaw": "11/06",
+    "status": null,
+    "capitalMillionKrw": 101,
+    "revenueMillionKrw": 0,
+    "netIncomeMillionKrw": 0,
+    "underwriters": [
+      "카카오페이증권"
+    ],
+    "sector": "그 외 기타 금융 지원 서비스업",
+    "ipoId": "3583",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3583&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "BNK스팩4호",
+    "marketHint": null,
+    "approvedDate": "2026-12-01",
+    "requestedDate": "2026-10-30",
+    "requestedDateRaw": "10/30",
+    "status": null,
+    "capitalMillionKrw": 31,
+    "revenueMillionKrw": 0,
+    "netIncomeMillionKrw": 0,
+    "underwriters": [
+      "BNK투자증권"
+    ],
+    "sector": "그 외 기타 금융 지원 서비스업",
+    "ipoId": "3580",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3580&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "피지티",
+    "marketHint": null,
+    "approvedDate": "2026-11-19",
+    "requestedDate": "2026-02-27",
+    "requestedDateRaw": "02/27",
+    "status": null,
+    "capitalMillionKrw": 6153,
+    "revenueMillionKrw": 46568,
+    "netIncomeMillionKrw": -6411,
+    "underwriters": [
+      "한국투자증권"
+    ],
+    "sector": "그 외 기타 화학제품 제조업",
+    "ipoId": "3486",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3486&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "범한메카텍(구.두산메카텍)",
+    "marketHint": null,
+    "approvedDate": "2026-11-12",
+    "requestedDate": "2026-07-31",
+    "requestedDateRaw": "07/31",
+    "status": null,
+    "capitalMillionKrw": 27607,
+    "revenueMillionKrw": 339209,
+    "netIncomeMillionKrw": -18141,
+    "underwriters": [
+      "유진투자증권",
+      "NH투자증권"
+    ],
+    "sector": "구조용 금속제품, 탱크 및 증기발",
+    "ipoId": "3549",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3549&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "이나인페이",
+    "marketHint": null,
+    "approvedDate": "2026-10-15",
+    "requestedDate": "2026-08-25",
+    "requestedDateRaw": "08/25",
+    "status": null,
+    "capitalMillionKrw": 10243,
+    "revenueMillionKrw": 64711,
+    "netIncomeMillionKrw": 19586,
+    "underwriters": [
+      "한국투자증권"
+    ],
+    "sector": "금융 지원 서비스업",
+    "ipoId": "3557",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3557&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "씨아이에스케미칼",
+    "marketHint": null,
+    "approvedDate": "2026-10-15",
+    "requestedDate": "2026-07-09",
+    "requestedDateRaw": "07/09",
+    "status": null,
+    "capitalMillionKrw": 12442,
+    "revenueMillionKrw": 15985,
+    "netIncomeMillionKrw": -11440,
+    "underwriters": [
+      "KB증권"
+    ],
+    "sector": "알루미늄 제련, 정련 및 합금 제조",
+    "ipoId": "3537",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3537&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "태석광학",
+    "marketHint": null,
+    "approvedDate": "2026-10-13",
+    "requestedDate": "2026-09-14",
+    "requestedDateRaw": "09/14",
+    "status": null,
+    "capitalMillionKrw": 3305,
+    "revenueMillionKrw": 79804,
+    "netIncomeMillionKrw": 4721,
+    "underwriters": [
+      "신한투자증권",
+      "대신증권"
+    ],
+    "sector": "안경 및 안경렌즈 제조업",
+    "ipoId": "3561",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3561&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "제이앤티지",
+    "marketHint": null,
+    "approvedDate": "2026-10-12",
+    "requestedDate": "2026-06-11",
+    "requestedDateRaw": "06/11",
+    "status": null,
+    "capitalMillionKrw": 7790,
+    "revenueMillionKrw": 72378,
+    "netIncomeMillionKrw": 9904,
+    "underwriters": [
+      "대신증권",
+      "NH투자증권"
+    ],
+    "sector": "그외 기타 분류안된 비금속 광물제",
+    "ipoId": "3523",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3523&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  },
+  {
+    "recordType": "pipeline_approved",
+    "companyName": "와이즈플래닛컴퍼니",
+    "marketHint": null,
+    "approvedDate": "2026-06-25",
+    "requestedDate": "2026-04-15",
+    "requestedDateRaw": "04/15",
+    "status": null,
+    "capitalMillionKrw": 861,
+    "revenueMillionKrw": 64848,
+    "netIncomeMillionKrw": 9375,
+    "underwriters": [
+      "대신증권"
+    ],
+    "sector": "광고물 문안, 도안, 설계 등 작성",
+    "ipoId": "3499",
+    "detailUrl": "https://www.38.co.kr/html/ipo/ipo.htm?o=v&key=1&no=3499&page=1",
+    "source": "38 Communications (38.co.kr) — IPO / 공모주 section",
+    "sourceUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+    "scrapedAt": "2026-12-31T02:18:21Z"
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "schema": "https://apify.com/schemas/v1/input.json",
+  "title": "Korea IPO Tracker input",
+  "description": "Pick a data mode. The default returns the upcoming Korean IPO subscription calendar.",
+  "type": "object",
+  "properties": {
+    "mode": {
+      "title": "Data mode",
+      "type": "string",
+      "description": "schedule = 공모주 청약일정 (subscription calendar, one row per IPO). bookbuilding = 수요예측 일정+결과 merged (band, final offer price, institutional competition ratio, lock-up commitment %). new_listings = 신규상장 (offer price vs first-day open/close and current price). pipeline = 승인·청구 종목 (KRX listing approval/request pipeline with revenue and net income). rights_offerings = 실권주/일반공모 (rights and general offerings on the upcoming-listing page).",
+      "enum": ["schedule", "bookbuilding", "new_listings", "pipeline", "rights_offerings"],
+      "default": "schedule",
+      "editor": "select"
+    },
+    "maxItems": {
+      "title": "Max records",
+      "type": "integer",
+      "description": "Stop after this many records have been saved to the dataset. You are charged only for saved records.",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 2000,
+      "editor": "number"
+    },
+    "maxPages": {
+      "title": "Max result pages per table",
+      "type": "integer",
+      "description": "How many list pages (30 rows each) of the source table to read. Page 1 holds the newest / most relevant rows.",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 30,
+      "editor": "number"
+    },
+    "onlyUpcoming": {
+      "title": "Only upcoming / open windows",
+      "type": "boolean",
+      "description": "For schedule and bookbuilding modes: keep only rows whose subscription or forecast window is open today or later (Korea time). Turn off to include closed / historical rows as well (required to see past book-building results).",
+      "default": true,
+      "editor": "checkbox"
+    },
+    "includeDetails": {
+      "title": "Include company detail pages (schedule mode)",
+      "type": "boolean",
+      "description": "For each schedule row, open the company's IPO detail page and add a `detail` object: market/코스닥·유가, ticker, sector, CEO, financials, total offering shares, par value, offering structure (신주모집/구주매출), demand-forecast and subscription period, payment/refund/listing dates, underwriting syndicate with quotas, allocation split (우리사주조합/기관/일반청약자), and the demand-forecast result. One extra request per company, capped by maxDetails.",
+      "default": false,
+      "editor": "checkbox"
+    },
+    "maxDetails": {
+      "title": "Max detail pages",
+      "type": "integer",
+      "description": "Upper bound on company detail pages fetched when includeDetails is on.",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 100,
+      "editor": "number"
+    },
+    "pipelineScope": {
+      "title": "Pipeline rows (pipeline mode)",
+      "type": "string",
+      "description": "all = approved (승인) and requested (청구) rows. approved = listing-approved companies only. requested = listed-request (청구) companies only.",
+      "enum": ["all", "approved", "requested"],
+      "default": "all",
+      "editor": "select"
+    },
+    "requestDelayMs": {
+      "title": "Delay between requests (ms)",
+      "type": "integer",
+      "description": "Polite pause between HTTP requests to 38.co.kr. Do not set to 0 for live runs.",
+      "default": 800,
+      "minimum": 0,
+      "maximum": 5000,
+      "editor": "number"
+    }
+  },
+  "required": []
+}

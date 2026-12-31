@@ -1,0 +1,79 @@
+{
+  "capturedAt": "2026-12-31T02:12:08+00:00",
+  "robotsTxt": {
+    "url": "https://www.38.co.kr/robots.txt",
+    "content": "User-agent: * \nDisallow: \n"
+  },
+  "requests": [
+    {
+      "file": "schedule_p1.html",
+      "url": "https://www.38.co.kr/html/fund/?o=k",
+      "status": 200,
+      "bytes": 74857,
+      "finalUrl": "https://www.38.co.kr/html/fund/?o=k"
+    },
+    {
+      "file": "bookbuilding_schedule_p1.html",
+      "url": "https://www.38.co.kr/html/fund/?o=r",
+      "status": 200,
+      "bytes": 67576,
+      "finalUrl": "https://www.38.co.kr/html/fund/?o=r"
+    },
+    {
+      "file": "bookbuilding_results_p1.html",
+      "url": "https://www.38.co.kr/html/fund/?o=r1",
+      "status": 200,
+      "bytes": 69832,
+      "finalUrl": "https://www.38.co.kr/html/fund/?o=r1"
+    },
+    {
+      "file": "new_listings_p1.html",
+      "url": "https://www.38.co.kr/html/fund/?o=nw",
+      "status": 200,
+      "bytes": 78741,
+      "finalUrl": "https://www.38.co.kr/html/fund/?o=nw"
+    },
+    {
+      "file": "pipeline_approved_p1.html",
+      "url": "https://www.38.co.kr/html/ipo/ipo.htm?key=1",
+      "status": 200,
+      "bytes": 66195,
+      "finalUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=1"
+    },
+    {
+      "file": "pipeline_requested_p1.html",
+      "url": "https://www.38.co.kr/html/ipo/ipo.htm?key=2",
+      "status": 200,
+      "bytes": 76401,
+      "finalUrl": "https://www.38.co.kr/html/ipo/ipo.htm?key=2"
+    },
+    {
+      "file": "rights_offerings_p1.html",
+      "url": "https://www.38.co.kr/html/ipo/listed_plan.php",
+      "status": 200,
+      "bytes": 51727,
+      "finalUrl": "https://www.38.co.kr/html/ipo/listed_plan.php"
+    },
+    {
+      "file": "detail_2366.html",
+      "url": "https://www.38.co.kr/html/fund/?o=v&no=2366&l=&page=1",
+      "status": 200,
+      "bytes": 266273,
+      "finalUrl": "https://www.38.co.kr/html/fund/?o=v&no=2366&l=&page=1"
+    },
+    {
+      "file": "detail_2341.html",
+      "url": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1",
+      "status": 200,
+      "bytes": 260425,
+      "finalUrl": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1"
+    },
+    {
+      "file": "detail_fund2_1846.html",
+      "url": "https://www.38.co.kr/html/fund2/index.htm?o=v&no=1846&l=&page=1",
+      "status": 200,
+      "bytes": 48214,
+      "finalUrl": "https://www.38.co.kr/html/fund2/index.htm?o=v&no=1846&l=&page=1"
+    }
+  ]
+}

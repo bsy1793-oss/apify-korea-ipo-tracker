@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Korea IPO Tracker output",
+  "description": "Records are stored in the default dataset. The run summary is available in the key-value store under SUMMARY.",
+  "properties": {
+    "records": {
+      "type": "string",
+      "title": "IPO records",
+      "description": "Dataset items — one per IPO schedule, book-building, new-listing, pipeline or rights-offering record.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Mode, number of items pushed, whether the charge limit was reached, and the source disclaimer.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}

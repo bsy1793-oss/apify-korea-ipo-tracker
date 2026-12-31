@@ -1,0 +1,212 @@
+{
+  "actorSpecification": 1,
+  "title": "Korea IPO Tracker dataset",
+  "description": "One row per IPO record. recordType tells which mode produced the row: ipo_schedule, bookbuilding, new_listing, pipeline_approved, pipeline_requested or rights_offering.",
+  "fields": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "recordType": {
+        "type": "string",
+        "title": "Record type",
+        "description": "Which source table the row came from.",
+        "enum": ["ipo_schedule", "bookbuilding", "new_listing", "pipeline_approved", "pipeline_requested", "rights_offering"],
+        "example": "ipo_schedule"
+      },
+      "companyName": {"type": "string", "title": "Company name", "description": "Issuer name as printed on 38.co.kr (Korean). A leftover market hint such as (유가) is removed from pipeline rows.", "example": "바이다"},
+      "market": {"type": ["string", "null"], "title": "Market (list row)", "description": "Reserved on list rows; the market (코스닥 / 유가증권) is filled in `detail.market` when includeDetails is on.", "example": null},
+      "subscriptionStart": {"type": ["string", "null"], "title": "Subscription start", "description": "First day of the retail subscription window (공모주일정), ISO date. Null when the source shows no date.", "example": "2027-02-02"},
+      "subscriptionEnd": {"type": ["string", "null"], "title": "Subscription end", "description": "Last day of the retail subscription window, ISO date.", "example": "2027-02-03"},
+      "subscriptionStatus": {"type": ["string", "null"], "title": "Subscription status", "description": "upcoming (starts after today, Korea time), open (today is inside the window) or closed (ended before today).", "enum": ["upcoming", "open", "closed", null], "example": "upcoming"},
+      "daysUntilSubscriptionStart": {"type": ["integer", "null"], "title": "Days until subscription start", "description": "Calendar days from today (Korea time) to the first subscription day. Negative when already started.", "example": 33},
+      "daysUntilSubscriptionEnd": {"type": ["integer", "null"], "title": "Days until subscription end", "description": "Calendar days from today (Korea time) to the last subscription day. Negative when already closed.", "example": 34},
+      "confirmedOfferPriceKrw": {"type": ["integer", "null"], "title": "Confirmed offer price (KRW)", "description": "Final offer price (확정공모가) in Korean won. Null while the price is not fixed yet.", "example": 8000},
+      "hopePriceLowKrw": {"type": ["integer", "null"], "title": "Hope price low (KRW)", "description": "Lower bound of the indicative price band (희망공모가 하단), KRW.", "example": 7000},
+      "hopePriceHighKrw": {"type": ["integer", "null"], "title": "Hope price high (KRW)", "description": "Upper bound of the indicative price band (희망공모가 상단), KRW.", "example": 9000},
+      "subscriptionCompetitionRatio": {"type": ["number", "null"], "title": "Subscription competition ratio", "description": "Retail subscription competition ratio as the ':1' multiple (e.g. 123.88 for '123.88:1' or '145.33'). Null when not published.", "example": 123.88},
+      "underwriters": {"type": "array", "items": {"type": "string"}, "title": "Underwriters", "description": "Lead/joint managers (주간사) in Korean, split on commas.", "example": ["NH투자증권"]},
+      "underwriterCount": {"type": "integer", "title": "Underwriter count", "description": "Number of underwriters in the `underwriters` array.", "example": 1},
+      "forecastStart": {"type": ["string", "null"], "title": "Book-building start", "description": "First day of the demand-forecast window (수요예측일), ISO date.", "example": "2027-01-25"},
+      "forecastEnd": {"type": ["string", "null"], "title": "Book-building end", "description": "Last day of the demand-forecast window, ISO date.", "example": "2027-01-29"},
+      "forecastStatus": {"type": ["string", "null"], "title": "Book-building status", "description": "upcoming / open / closed. A published result makes the row closed even when the schedule date is gone from page 1.", "enum": ["upcoming", "open", "closed", null], "example": "upcoming"},
+      "daysUntilForecastStart": {"type": ["integer", "null"], "title": "Days until book-building start", "description": "Calendar days from today (Korea time) to the first demand-forecast day.", "example": 25},
+      "forecastResultDate": {"type": ["string", "null"], "title": "Book-building result date", "description": "The 예측일 printed on the 수요예측 결과 table for the company, ISO date.", "example": "2026-12-03"},
+      "resultPublished": {"type": "boolean", "title": "Result published", "description": "True when the company appears on the 수요예측 결과 table (confirmed price, institutional competition ratio).", "example": false},
+      "offerPricePosition": {"type": ["string", "null"], "title": "Offer price vs band", "description": "below_band, within_band or at_or_above_band_top — where the confirmed offer price sits relative to the indicative band.", "enum": ["below_band", "within_band", "at_or_above_band_top", null], "example": "below_band"},
+      "offerAmountMillionKrw": {"type": ["integer", "null"], "title": "Offer amount (KRW million)", "description": "Total offering amount in million KRW (공모금액 / 공모금액(백만원)).", "example": 15400},
+      "institutionalCompetitionRatio": {"type": ["number", "null"], "title": "Institutional competition ratio", "description": "Book-building competition ratio of institutional bids (기관경쟁률) as the ':1' multiple.", "example": 65.52},
+      "lockupCommitmentPct": {"type": ["number", "null"], "title": "Lock-up commitment (%)", "description": "Share of institutional bids that committed to a lock-up (의무보유확약), in percent (1.07 means 1.07%).", "example": 1.07},
+      "listingDate": {"type": ["string", "null"], "title": "Listing date", "description": "First trading day (신규상장일 / 상장예정일), ISO date.", "example": "2026-12-24"},
+      "daysSinceListing": {"type": ["integer", "null"], "title": "Days since listing", "description": "Calendar days since the listing date (new_listing rows).", "example": 7},
+      "offerPriceKrw": {"type": ["integer", "null"], "title": "Offer price (KRW)", "description": "IPO offer price (공모가), KRW.", "example": 8000},
+      "firstDayOpenPriceKrw": {"type": ["integer", "null"], "title": "First-day open price (KRW)", "description": "Opening price on the first trading day (시초가), KRW.", "example": 25300},
+      "firstDayOpenVsOfferPct": {"type": ["number", "null"], "title": "First-day open vs offer (%)", "description": "First-day open price as percent change against the offer price, as printed (시초/공모).", "example": 216.25},
+      "firstDayClosePriceKrw": {"type": ["integer", "null"], "title": "First-day close price (KRW)", "description": "Closing price on the first trading day (첫날종가), KRW.", "example": 22850},
+      "firstDayCloseVsOfferPct": {"type": ["number", "null"], "title": "First-day close vs offer (%)", "description": "First-day close percent change against the offer price (derived from 첫날종가 and 공모가).", "example": 185.62},
+      "currentPriceKrw": {"type": ["integer", "null"], "title": "Current price (KRW)", "description": "Latest price shown on the new-listings table (현재가), KRW. Null when the source shows '-'.", "example": 50100},
+      "dailyChangePct": {"type": ["number", "null"], "title": "Daily change (%)", "description": "Day-over-day price change (전일비), percent.", "example": 29.79},
+      "returnVsOfferPct": {"type": ["number", "null"], "title": "Return vs offer (%)", "description": "Current price against the offer price (공모가대비 등락률), percent.", "example": 526.25},
+      "marketHint": {"type": ["string", "null"], "title": "Market hint", "description": "KOSPI / KOSDAQ / KONEX when the source name carries a hint such as (유가).", "enum": ["KOSPI", "KOSDAQ", "KONEX", null], "example": "KOSPI"},
+      "approvedDate": {"type": ["string", "null"], "title": "Approval date", "description": "Listing approval date (승인일) for pipeline_approved rows, ISO date.", "example": "2026-12-23"},
+      "requestedDate": {"type": ["string", "null"], "title": "Listing request date", "description": "Date the listing request (청구일) was filed, ISO date. For approved rows the source prints only MM/DD; the year is inferred from the approval date.", "example": "2026-06-26"},
+      "requestedDateRaw": {"type": ["string", "null"], "title": "Listing request date (raw)", "description": "The raw 청구일 text as printed ('06/26' or '2026/12/22').", "example": "06/26"},
+      "status": {"type": ["string", "null"], "title": "Pipeline status", "description": "Status text printed on the 청구종목 table (usually empty).", "example": null},
+      "capitalMillionKrw": {"type": ["integer", "null"], "title": "Capital (KRW million)", "description": "Capital stock (자본금) in million KRW.", "example": 23022},
+      "revenueMillionKrw": {"type": ["integer", "null"], "title": "Revenue (KRW million)", "description": "Revenue (매출액) in million KRW.", "example": 2093051},
+      "netIncomeMillionKrw": {"type": ["integer", "null"], "title": "Net income (KRW million)", "description": "Net income (당기순이익) in million KRW; negative is a loss.", "example": -148064},
+      "sector": {"type": ["string", "null"], "title": "Sector", "description": "Main business (주업종) as printed (Korean).", "example": "휴양콘도 운영업"},
+      "offeringType": {"type": ["string", "null"], "title": "Offering type", "description": "실권주 (rights offering) or 일반공모 (general offering).", "example": "일반공모"},
+      "firstIssuePriceKrw": {"type": ["integer", "null"], "title": "First issue price (KRW)", "description": "Initial issue price (1차발행가), KRW.", "example": 1427},
+      "finalIssuePriceKrw": {"type": ["integer", "null"], "title": "Final issue price (KRW)", "description": "Confirmed issue price (확정발행가), KRW.", "example": 1242},
+      "referencePriceKrw": {"type": ["integer", "null"], "title": "Reference share price (KRW)", "description": "Share price printed as the reference (주가), KRW.", "example": 1414},
+      "priceVsIssuePct": {"type": ["number", "null"], "title": "Price vs issue (%)", "description": "Reference price as percent of the issue price (발행가 대비), as printed.", "example": 113.85},
+      "subscriptionCompetitionRaw": {"type": ["string", "null"], "title": "Subscription competition (raw)", "description": "Raw 청약경쟁률 text, including '실권없음' when no shares were left unsubscribed.", "example": "0.96:1"},
+      "detailUrl": {"type": ["string", "null"], "title": "Source detail URL", "description": "38.co.kr detail page for the IPO / pipeline item.", "example": "https://www.38.co.kr/html/fund/?o=v&no=2367&l=&page=1"},
+      "ipoId": {"type": ["string", "null"], "title": "38.co.kr IPO id", "description": "The `no` identifier used on 38.co.kr detail pages (o=v&no=<ipoId>); stable across runs, handy as a join key.", "example": "2367"},
+      "detail": {
+        "type": "object",
+        "title": "Company detail (optional)",
+        "description": "Present when includeDetails is on (schedule mode). Parsed from the company's IPO detail page.",
+        "properties": {
+          "progress": {"type": ["string", "null"], "description": "Progress label (진행상황), e.g. 공모주 or 신규상장."},
+          "market": {"type": ["string", "null"], "description": "Listing market (시장구분): 코스닥 / 유가증권."},
+          "ticker": {"type": ["string", "null"], "description": "Ticker (종목코드)."},
+          "sector": {"type": ["string", "null"], "description": "Business description (업종)."},
+          "ceo": {"type": ["string", "null"], "description": "Representative director (대표자)."},
+          "companyType": {"type": ["string", "null"], "description": "Company category (기업구분), e.g. 중소일반."},
+          "address": {"type": ["string", "null"], "description": "Head office address (본점소재지)."},
+          "homepage": {"type": ["string", "null"], "description": "Homepage (홈페이지)."},
+          "phone": {"type": ["string", "null"], "description": "Phone (대표전화)."},
+          "largestShareholder": {"type": ["string", "null"], "description": "Largest shareholder (최대주주)."},
+          "revenueMillionKrw": {"type": ["integer", "null"], "description": "Revenue (매출액), million KRW."},
+          "netIncomeMillionKrw": {"type": ["integer", "null"], "description": "Net income (순이익), million KRW."},
+          "capitalMillionKrw": {"type": ["integer", "null"], "description": "Capital (자본금), million KRW."},
+          "totalOfferingShares": {"type": ["integer", "null"], "description": "Total offering shares (총공모주식수)."},
+          "parValueKrw": {"type": ["integer", "null"], "description": "Par value per share (액면가), KRW."},
+          "offeringStructure": {"type": ["string", "null"], "description": "New-share vs secondary split (상장공모): '신주모집 : ... / 구주매출 : ...'."},
+          "hopePriceLowKrw": {"type": ["integer", "null"], "description": "Hope price band low (희망공모가액), KRW."},
+          "hopePriceHighKrw": {"type": ["integer", "null"], "description": "Hope price band high (희망공모가액), KRW."},
+          "confirmedOfferPriceKrw": {"type": ["integer", "null"], "description": "Confirmed offer price (확정공모가), KRW."},
+          "offerAmountMillionKrw": {"type": ["integer", "null"], "description": "Offer amount (공모금액), million KRW."},
+          "subscriptionCompetitionRatio": {"type": ["number", "null"], "description": "Retail subscription competition ratio on the detail page."},
+          "underwriters": {"type": "array", "items": {"type": "string"}, "description": "Underwriters (주간사)."},
+          "demandForecastPeriod": {"type": "object", "properties": {"start": {"type": ["string", "null"]}, "end": {"type": ["string", "null"]}}, "description": "수요예측일 window, ISO dates."},
+          "subscriptionPeriod": {"type": "object", "properties": {"start": {"type": ["string", "null"]}, "end": {"type": ["string", "null"]}}, "description": "공모청약일 window, ISO dates."},
+          "allotmentNoticeDate": {"type": ["string", "null"], "description": "Allotment notice date (배정공고일), ISO date."},
+          "paymentDate": {"type": ["string", "null"], "description": "Payment date (납입일), ISO date."},
+          "refundDate": {"type": ["string", "null"], "description": "Refund date (환불일), ISO date."},
+          "listingDate": {"type": ["string", "null"], "description": "Listing date (상장일), ISO date. Null until announced."},
+          "institutionalCompetitionRatio": {"type": ["number", "null"], "description": "Institutional book-building competition ratio (기관경쟁률)."},
+          "lockupCommitmentPct": {"type": ["number", "null"], "description": "Lock-up commitment ratio (의무보유확약), percent."},
+          "syndicate": {
+            "type": "array",
+            "description": "Underwriting syndicate rows (인수회사 / 주식수 / 청약한도 / 기타).",
+            "items": {
+              "type": "object",
+              "properties": {
+                "company": {"type": "string"},
+                "shares": {"type": ["string", "null"]},
+                "quota": {"type": ["string", "null"]},
+                "role": {"type": ["string", "null"]}
+              }
+            }
+          },
+          "allocation": {
+            "type": "object",
+            "description": "Allocation split (그룹별 배정) as printed: employee (우리사주조합), institutional (기관투자자등), retail (일반청약자).",
+            "properties": {
+              "employee": {"type": ["string", "null"]},
+              "institutional": {"type": ["string", "null"]},
+              "retail": {"type": ["string", "null"]}
+            }
+          }
+        }
+      },
+      "source": {"type": "string", "title": "Source", "description": "Data source name kept for attribution.", "example": "38 Communications (38.co.kr) — IPO / 공모주 section"},
+      "sourceUrl": {"type": "string", "title": "Source URL", "description": "List page the record was read from.", "example": "https://www.38.co.kr/html/fund/?o=k"},
+      "sourceResultsUrl": {"type": ["string", "null"], "title": "Results page URL", "description": "Second source page for bookbuilding rows (수요예측 결과).", "example": "https://www.38.co.kr/html/fund/?o=r1"},
+      "scrapedAt": {"type": "string", "title": "Scraped at", "description": "UTC timestamp of the run (ISO 8601).", "example": "2026-12-31T02:15:00Z"}
+    },
+    "required": ["recordType", "companyName", "source", "sourceUrl", "scrapedAt"]
+  },
+  "views": {
+    "overview": {
+      "title": "Overview (all modes)",
+      "description": "One line per IPO record regardless of mode.",
+      "transformation": {
+        "fields": ["recordType", "companyName", "subscriptionStart", "subscriptionEnd", "forecastStart", "forecastEnd", "forecastResultDate", "confirmedOfferPriceKrw", "subscriptionCompetitionRatio", "institutionalCompetitionRatio", "lockupCommitmentPct", "listingDate", "returnVsOfferPct", "detailUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "detailUrl": {"label": "Detail", "format": "link"}
+        }
+      }
+    },
+    "subscriptionSchedule": {
+      "title": "Subscription schedule",
+      "description": "공모주 청약일정 (mode=schedule).",
+      "transformation": {
+        "fields": ["companyName", "subscriptionStart", "subscriptionEnd", "subscriptionStatus", "daysUntilSubscriptionStart", "confirmedOfferPriceKrw", "hopePriceLowKrw", "hopePriceHighKrw", "subscriptionCompetitionRatio", "underwriters", "detailUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "detailUrl": {"label": "Detail", "format": "link"}
+        }
+      }
+    },
+    "bookbuilding": {
+      "title": "Book-building",
+      "description": "수요예측 일정 + 결과 (mode=bookbuilding).",
+      "transformation": {
+        "fields": ["companyName", "forecastStart", "forecastEnd", "forecastStatus", "forecastResultDate", "resultPublished", "hopePriceLowKrw", "hopePriceHighKrw", "confirmedOfferPriceKrw", "offerPricePosition", "offerAmountMillionKrw", "institutionalCompetitionRatio", "lockupCommitmentPct", "underwriters", "detailUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "detailUrl": {"label": "Detail", "format": "link"}
+        }
+      }
+    },
+    "newListings": {
+      "title": "New listings",
+      "description": "신규상장 and performance vs offer price (mode=new_listings).",
+      "transformation": {
+        "fields": ["companyName", "listingDate", "offerPriceKrw", "firstDayOpenPriceKrw", "firstDayOpenVsOfferPct", "firstDayClosePriceKrw", "firstDayCloseVsOfferPct", "currentPriceKrw", "dailyChangePct", "returnVsOfferPct", "detailUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "detailUrl": {"label": "Detail", "format": "link"}
+        }
+      }
+    },
+    "pipeline": {
+      "title": "IPO pipeline",
+      "description": "승인 / 청구 종목 (mode=pipeline).",
+      "transformation": {
+        "fields": ["recordType", "companyName", "marketHint", "approvedDate", "requestedDate", "capitalMillionKrw", "revenueMillionKrw", "netIncomeMillionKrw", "underwriters", "sector", "detailUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "detailUrl": {"label": "Detail", "format": "link"}
+        }
+      }
+    },
+    "rightsOfferings": {
+      "title": "Rights & general offerings",
+      "description": "실권주 / 일반공모 (mode=rights_offerings).",
+      "transformation": {
+        "fields": ["offeringType", "companyName", "listingDate", "firstIssuePriceKrw", "finalIssuePriceKrw", "referencePriceKrw", "priceVsIssuePct", "subscriptionCompetitionRaw", "underwriters", "detailUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "detailUrl": {"label": "Detail", "format": "link"}
+        }
+      }
+    }
+  }
+}

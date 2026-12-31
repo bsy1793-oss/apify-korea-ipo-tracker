@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "korea-ipo-tracker",
+  "title": "Korea IPO Tracker — 공모주 청약일정, 수요예측, 신규상장",
+  "description": "South Korean IPO (공모주) data as clean English JSON: subscription schedule, demand-forecast (book-building) results with institutional competition ratio and lock-up commitment, new-listing first-day performance vs offer price, and the KRX approval/request pipeline. Optional company details (underwriting syndicate, allocation, valuation dates). Source: public 38.co.kr IPO pages. Pay per record.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 1024,
+  "defaultMemoryMbytes": 256,
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
