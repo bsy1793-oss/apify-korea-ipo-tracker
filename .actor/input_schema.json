@@ -1,6 +1,5 @@
 {
   "schemaVersion": 1,
-  "schema": "https://apify.com/schemas/v1/input.json",
   "title": "Korea IPO Tracker input",
   "description": "Pick a data mode. The default returns the upcoming Korean IPO subscription calendar.",
   "type": "object",
