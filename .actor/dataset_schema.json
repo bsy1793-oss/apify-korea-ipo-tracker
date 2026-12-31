@@ -3,7 +3,7 @@
   "title": "Korea IPO Tracker dataset",
   "description": "One row per IPO record. recordType tells which mode produced the row: ipo_schedule, bookbuilding, new_listing, pipeline_approved, pipeline_requested or rights_offering.",
   "fields": {
-    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$schema": "http://json-schema.org/draft-07/schema#",
     "type": "object",
     "properties": {
       "recordType": {

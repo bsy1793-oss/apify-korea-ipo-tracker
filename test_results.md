@@ -98,7 +98,17 @@ samples/sample_schedule_upcoming.json: 9 items -> OK
 TOTAL 71 items validated, all valid
 ```
 
-검증기(`tests/validate_output.py`)는 `.actor/dataset_schema.json`의 `fields`(JSON Schema 2020-12 부분집합: type/union-null/enum/required/properties/items)로 모든 행을 검사합니다. 예상 밖 필드·누락 필수 필드·타입 불일치를 모두 잡아냈으며(초기 `ipoId` 누락을 이 검증으로 발견해 스키마에 추가), 최종 71행 오류 0건.
+검증기(`tests/validate_output.py`)는 `.actor/dataset_schema.json`의 `fields`(JSON Schema Draft-07 부분집합: type/union-null/enum/required/properties/items)로 모든 행을 검사합니다. 예상 밖 필드·누락 필수 필드·타입 불일치를 모두 잡아냈으며(초기 `ipoId` 누락을 이 검증으로 발견해 스키마에 추가), 최종 71행 오류 0건.
+
+### 2026-12-31 빌드 #2 수정 — dataset schema Draft-07 전환
+
+Apify Console 빌드 #2(`de5dc79`)에서 `ERROR: Dataset schema compilation failed`가 발생해 `fields.$schema`를 `https://json-schema.org/draft/2020-12/schema` → `http://json-schema.org/draft-07/schema#`로 고쳤습니다(Apify 문서: 「valid JSON schema draft-07, so the `$schema` line … must be exactly this value or it must be omitted」).
+
+- Python `jsonschema 4.26.0` `Draft7Validator.check_schema(fields)` → OK(메타스키마 검증), `Draft7Validator(fields)` 컴파일 OK
+- 샘플 71행(`sample_output.json` + `samples/*.json` 6종) Draft-07 검증 오류 0건
+- 뷰 6종의 `transformation.fields`·`display.properties`가 모두 `fields.properties`에 존재, 예제(`example`) 값 전부 해당 필드 스키마에 부합
+- `python3 -m unittest discover -s tests -p 'test_*.py'` → Ran 43 tests, OK
+- `tests/validate_output.py --check-schemas`에 `fields.$schema`가 draft-07(또는 생략)인지 검사하는 가드를 추가
 
 ---
 

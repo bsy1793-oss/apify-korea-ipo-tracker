@@ -17,6 +17,9 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCHEMA_PATH = os.path.join(ROOT, ".actor", "dataset_schema.json")
+# Apify compiles `fields` with AJV's draft-07 meta-schema only; any other $schema
+# (e.g. 2020-12) makes the build fail with "Dataset schema compilation failed".
+DRAFT07_URI = "http://json-schema.org/draft-07/schema#"
 
 _TYPE_MAP = {
     "string": str,
@@ -107,6 +110,12 @@ def check_actor_schemas() -> list[str]:
     for key in ("actorSpecification", "fields", "views"):
         if key not in ds:
             errors.append(f"dataset_schema.json: missing '{key}'")
+    fields = ds.get("fields") if isinstance(ds.get("fields"), dict) else {}
+    if fields.get("$schema") not in (None, DRAFT07_URI):
+        errors.append(
+            f"dataset_schema.json: fields.$schema must be '{DRAFT07_URI}' or omitted "
+            f"(got {fields.get('$schema')!r})"
+        )
     with open(os.path.join(ROOT, ".actor", "output_schema.json"), encoding="utf-8") as fh:
         out = json.load(fh)
     if out.get("actorOutputSchemaVersion") != 1:
